@@ -61,7 +61,6 @@ export default function Home() {
             </nav>
           </header>
 
-          <div className="hero-image" role="img" aria-label="Fashion editorial portrait" />
           <div className="hero-copy">
             <p className="eyebrow light">Independent creative studio · Lagos, Nigeria</p>
             <p className="intro">Hey, I’m Tolu</p>
