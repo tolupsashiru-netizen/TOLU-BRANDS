@@ -125,3 +125,13 @@ h1 em,h2 em{color:#e1c6b0}
 .pill-link,.contact-button{background:#c68b65}
 .about-photo{filter:grayscale(.72)}
 @media(max-width:800px){.hero h1{font-size:clamp(70px,15vw,105px);letter-spacing:-3px}.about h2,.section-heading h2,.services h2,.contact h2{letter-spacing:-1.5px}}
+
+/* Restore the original TOLU BRANDS orange palette */
+:root{--orange:#ff5418}
+.hero{background:radial-gradient(ellipse at 35% 48%,#ff7a00 0%,#ff3d0b 42%,#9d171c 76%,#371016 100%)}
+.hero:after{background:linear-gradient(90deg,rgba(255,91,0,.12),transparent 54%,rgba(22,0,0,.3))}
+.brand-mark{color:#ffda28}
+h1 em,h2 em{color:#ffd2bd}
+.orange-line{background:#ffcf2c}
+.about h2 em,.section-heading h2 em,.services h2 em,.contact h2 em{color:#ff5418}
+.nav-cta span,.pill-link span,.contact-button span,.pill-link,.contact-button{background:#ff5418}
