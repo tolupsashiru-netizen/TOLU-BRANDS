@@ -148,3 +148,24 @@ h1 em,h2 em{color:#ffd2bd}
 .footer-brand .brand-image{width:clamp(145px,13vw,165px);max-height:62px}
 @media(max-width:800px){.brand-image{width:145px;max-height:58px}.footer-brand .brand-image{width:135px;max-height:54px}}
 @media(max-width:480px){.brand-image{width:132px;max-height:52px}.footer-brand .brand-image{width:124px;max-height:48px}}
+
+
+/* Oversized TOLU BRANDS identity — triple the previous logo scale */
+.header{height:220px}
+.brand-image{width:clamp(480px,45vw,570px);max-height:216px;filter:contrast(1.2) saturate(1.12)}
+.footer-brand .brand-image{width:clamp(435px,39vw,495px);max-height:186px}
+.hero-copy{top:285px}
+.hero-aside{top:340px}
+@media(max-width:800px){
+  .header{height:175px}
+  .brand-image{width:min(330px,72vw);max-height:150px}
+  .footer-brand .brand-image{width:min(300px,68vw);max-height:135px}
+  .hero-copy{top:250px}
+  .hero-aside{top:auto;bottom:125px}
+}
+@media(max-width:480px){
+  .header{height:150px}
+  .brand-image{width:min(285px,70vw);max-height:128px}
+  .footer-brand .brand-image{width:min(260px,66vw);max-height:116px}
+  .hero-copy{top:225px}
+}
