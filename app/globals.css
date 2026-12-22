@@ -169,3 +169,46 @@ h1 em,h2 em{color:#ffd2bd}
   .footer-brand .brand-image{width:min(260px,66vw);max-height:116px}
   .hero-copy{top:225px}
 }
+
+
+/* Enforce the 3x TOLU BRANDS logo scale in both header and footer */
+.header .brand {
+  flex: 0 0 auto;
+}
+.header .brand-image {
+  width: 570px !important;
+  max-width: 48vw;
+  max-height: 216px;
+  flex: 0 0 auto;
+}
+.footer .footer-brand {
+  flex: 0 0 auto;
+}
+.footer .footer-brand .brand-image {
+  width: 495px !important;
+  max-width: 40vw;
+  max-height: 186px;
+  flex: 0 0 auto;
+}
+@media (max-width: 800px) {
+  .header .brand-image {
+    width: min(330px, 72vw) !important;
+    max-width: 72vw;
+    max-height: 150px;
+  }
+  .footer .footer-brand .brand-image {
+    width: min(300px, 68vw) !important;
+    max-width: 68vw;
+    max-height: 135px;
+  }
+}
+@media (max-width: 480px) {
+  .header .brand-image {
+    width: min(285px, 70vw) !important;
+    max-height: 128px;
+  }
+  .footer .footer-brand .brand-image {
+    width: min(260px, 66vw) !important;
+    max-height: 116px;
+  }
+}
