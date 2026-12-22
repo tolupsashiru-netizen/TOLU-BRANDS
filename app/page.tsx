@@ -62,15 +62,15 @@ export default function Home() {
           </header>
 
           <div className="hero-copy">
-            <p className="eyebrow light">Independent creative studio · Lagos, Nigeria</p>
-            <p className="intro">Hey, I’m Tolu</p>
-            <h1>Creative<br />by <em>nature.</em></h1>
+            <p className="eyebrow light">Independent fashion & design brand · Lagos, Nigeria</p>
+            <p className="intro">A vision of my own.</p>
+            <h1>Designed<br />with <em>intention.</em></h1>
           </div>
           <div className="hero-aside">
             <span className="orange-line" />
-            <h2>Great design should<br />feel like <em>you.</em></h2>
-            <p>I bring ideas to life through considered fashion, footwear and visual storytelling.</p>
-            <a className="text-link light-link" href="#about">Discover the studio <ArrowDownRight size={17} /></a>
+            <h2>Simplicity with<br /><em>a statement.</em></h2>
+            <p>Thoughtful fashion and footwear design, shaped by quality, detail and a clear point of view.</p>
+            <a className="text-link light-link" href="#about">Discover the story <ArrowDownRight size={17} /></a>
           </div>
           <div className="hero-bottom">
             <div><span>01 / EXPERTISE</span><strong>Fashion design</strong></div>
@@ -81,7 +81,7 @@ export default function Home() {
         </section>
 
         <section className="trust-strip" aria-label="Areas of practice">
-          <p>Ideas made<br />with intention</p>
+          <p>Designed with<br />intention</p>
           <div><span className="trust-symbol">✳</span> Fashion</div>
           <div><span className="trust-symbol">◒</span> Footwear</div>
           <div><span className="trust-symbol">✦</span> Creative</div>
@@ -92,13 +92,13 @@ export default function Home() {
           <div className="section-kicker"><span>01</span> / BEHIND THE BRAND</div>
           <div className="about-grid">
             <div>
-              <p className="orange-label">The thinking behind the work</p>
-              <h2>Shaping ideas<br />into <em>experiences</em><br />that stay with you.</h2>
+              <p className="orange-label">The thinking behind the brand</p>
+              <h2>Simple by design.<br /><em>Distinctive</em><br />by nature.</h2>
             </div>
             <div className="about-copy">
-              <h3>I’m a multidisciplinary creative focused on fashion design, shoe pattern making and building distinctive visual identities.</h3>
-              <p>My approach brings creativity and craft together. From the first sketch to the details that make a piece work, I care about thoughtful design, strong form and the story behind every project.</p>
-              <a className="pill-link" href="#contact">Let’s create together <span><ArrowRight size={17} /></span></a>
+              <h3>I wanted to build something of my own in fashion—something with a clear identity and a point of view.</h3>
+              <p>TOLU BRANDS is the beginning of that journey. I’m drawn to simplicity, quality and sophistication, and I believe a design can be understated while still having character. Every idea deserves intention, care and attention to detail.</p>
+              <a className="pill-link" href="#contact">Start a conversation <span><ArrowRight size={17} /></span></a>
             </div>
           </div>
           <div className="about-images">
@@ -111,8 +111,8 @@ export default function Home() {
         <section className="work-section section-pad" id="work">
           <div className="section-kicker"><span>02</span> / SELECTED WORK</div>
           <div className="section-heading">
-            <div><p className="orange-label">A few things I’ve been making</p><h2>Ideas, made <em>real.</em></h2></div>
-            <p>A selection of creative directions and visual explorations. More projects will be added as the portfolio grows.</p>
+            <div><p className="orange-label">A point of view in progress</p><h2>Made with <em>purpose.</em></h2></div>
+            <p>A developing collection of fashion, footwear and creative explorations guided by thoughtful design and a distinct point of view.</p>
           </div>
           <div className="project-grid">
             {projects.map((project) => (
@@ -132,9 +132,9 @@ export default function Home() {
           <div className="section-kicker"><span>03</span> / WHAT I DO</div>
           <div className="services-layout">
             <div className="services-intro">
-              <p className="orange-label">Good work starts with a good idea</p>
-              <h2>Creative skills.<br /><em>Considered</em> craft.</h2>
-              <p>From early concepts to the finishing details, I help turn a creative vision into something tangible.</p>
+              <p className="orange-label">Thoughtful from the first idea</p>
+              <h2>Less noise.<br /><em>More meaning.</em></h2>
+              <p>My focus is on creating with intention—bringing together a clear concept, considered details and quality execution.</p>
             </div>
             <div className="service-list">
               {services.map(([number, title, description]) => (
@@ -151,13 +151,13 @@ export default function Home() {
         <section className="contact section-pad" id="contact">
           <div className="section-kicker"><span>04</span> / START A CONVERSATION</div>
           <div className="contact-content">
-            <p className="orange-label">Have a project in mind?</p>
-            <h2>Let’s make<br />something <em>matter.</em></h2>
+            <p className="orange-label">Every good idea starts somewhere</p>
+            <h2>Let’s create<br />something <em>distinctive.</em></h2>
             <a className="contact-button" href="mailto:hello@tolubrands.com">Get in touch <span><ArrowUpRight size={19} /></span></a>
           </div>
           <footer className="footer">
             <a className="brand footer-brand" href="#home"><span className="brand-mark">T<span>B</span></span><span className="brand-name">TOLU<br />BRANDS</span></a>
-            <p>Independent by nature. Creative by design.<br />Lagos, Nigeria.</p>
+            <p>Designed with intention. Made to stand out.<br />Lagos, Nigeria.</p>
             <div className="footer-links">
               <a href="mailto:hello@tolubrands.com" aria-label="Email"><Mail size={18} /></a>
               <a href="#contact" aria-label="Instagram"><Instagram size={18} /></a>
