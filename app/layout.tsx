@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description:
     "TOLU BRANDS is an emerging fashion and design brand shaped by simplicity, quality and sophisticated creative expression. Fashion design and footwear pattern making.",
   keywords: ["Tolu Brands", "fashion design", "shoe pattern making", "creative direction"],
+  icons: { icon: "/favicon.jpeg" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
