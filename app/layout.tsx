@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "TOLU BRANDS — Fashion, Footwear & Creative Direction",
+  title: "TOLU BRANDS — Designed with Intention",
   description:
-    "The creative portfolio of Tolu Brands. Fashion design, shoe pattern making and thoughtful creative direction.",
+    "TOLU BRANDS is an emerging fashion and design brand shaped by simplicity, quality and sophisticated creative expression. Fashion design and footwear pattern making.",
   keywords: ["Tolu Brands", "fashion design", "shoe pattern making", "creative direction"],
 };
 
