@@ -135,3 +135,9 @@ h1 em,h2 em{color:#ffd2bd}
 .orange-line{background:#ffcf2c}
 .about h2 em,.section-heading h2 em,.services h2 em,.contact h2 em{color:#ff5418}
 .nav-cta span,.pill-link span,.contact-button span,.pill-link,.contact-button{background:#ff5418}
+
+
+/* TOLU BRANDS image logo */
+.brand-image{display:block;width:clamp(112px,11vw,150px);height:auto;max-height:58px;object-fit:contain;object-position:left center}
+.footer-brand .brand-image{width:clamp(100px,10vw,132px);max-height:48px}
+@media(max-width:640px){.brand-image{width:112px;max-height:46px}.footer-brand .brand-image{width:104px;max-height:42px}}
