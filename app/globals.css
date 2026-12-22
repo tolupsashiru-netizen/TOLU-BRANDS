@@ -141,3 +141,10 @@ h1 em,h2 em{color:#ffd2bd}
 .brand-image{display:block;width:clamp(112px,11vw,150px);height:auto;max-height:58px;object-fit:contain;object-position:left center}
 .footer-brand .brand-image{width:clamp(100px,10vw,132px);max-height:48px}
 @media(max-width:640px){.brand-image{width:112px;max-height:46px}.footer-brand .brand-image{width:104px;max-height:42px}}
+
+
+/* Make the TOLU BRANDS logo more prominent */
+.brand-image{width:clamp(160px,15vw,190px);max-height:72px;filter:contrast(1.12) saturate(1.08)}
+.footer-brand .brand-image{width:clamp(145px,13vw,165px);max-height:62px}
+@media(max-width:800px){.brand-image{width:145px;max-height:58px}.footer-brand .brand-image{width:135px;max-height:54px}}
+@media(max-width:480px){.brand-image{width:132px;max-height:52px}.footer-brand .brand-image{width:124px;max-height:48px}}
