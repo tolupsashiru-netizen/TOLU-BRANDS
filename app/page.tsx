@@ -8,21 +8,21 @@ const projects = [
     number: "01",
     category: "Fashion design",
     title: "Form & Function",
-    image: "https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=1100&q=85",
+    image: "/african-trousers.jpeg",
     alt: "Minimal contemporary fashion outerwear",
   },
   {
     number: "02",
     category: "Footwear concept",
     title: "Made to Move",
-    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1100&q=85",
+    image: "/footwear.jpeg",
     alt: "Sculptural sneaker footwear",
   },
   {
     number: "03",
     category: "Creative direction",
     title: "The New Classic",
-    image: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=85",
+    image: "/creative-thinking.jpeg",
     alt: "Editorial fashion portrait",
   },
 ];
@@ -46,8 +46,7 @@ export default function Home() {
         <section className="hero" id="home">
           <header className="header">
             <a className="brand" href="#home" aria-label="Tolu Brands home">
-              <span className="brand-mark">T<span>B</span></span>
-              <span className="brand-name">TOLU<br />BRANDS</span>
+              <img className="brand-image" src="/tb-logo.png" alt="TOLU BRANDS" />
             </a>
             <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">
               {menuOpen ? <X size={22} /> : <Menu size={22} />}
@@ -125,7 +124,6 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <p className="portfolio-note">Portfolio imagery is currently illustrative. Replace these visuals with photographs of your own completed work before publishing to clients.</p>
         </section>
 
         <section className="services section-pad" id="services">
@@ -156,7 +154,7 @@ export default function Home() {
             <a className="contact-button" href="mailto:hello@tolubrands.com">Get in touch <span><ArrowUpRight size={19} /></span></a>
           </div>
           <footer className="footer">
-            <a className="brand footer-brand" href="#home"><span className="brand-mark">T<span>B</span></span><span className="brand-name">TOLU<br />BRANDS</span></a>
+            <a className="brand footer-brand" href="#home"><img className="brand-image" src="/tb-logo.png" alt="TOLU BRANDS" /></a>
             <p>Designed with intention. Made to stand out.<br />Lagos, Nigeria.</p>
             <div className="footer-links">
               <a href="mailto:hello@tolubrands.com" aria-label="Email"><Mail size={18} /></a>
