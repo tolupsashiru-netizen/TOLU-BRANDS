@@ -212,3 +212,53 @@ h1 em,h2 em{color:#ffd2bd}
     max-height: 116px;
   }
 }
+
+
+/* Refine hero spacing around the enlarged brand mark */
+.hero {
+  min-height: 660px;
+}
+.header {
+  height: 190px;
+}
+.hero-copy {
+  top: 245px;
+}
+.hero-aside {
+  top: 295px;
+}
+.hero-bottom {
+  bottom: 30px;
+}
+@media (max-width: 800px) {
+  .hero {
+    min-height: 680px;
+  }
+  .header {
+    height: 170px;
+  }
+  .hero-copy {
+    top: 220px;
+  }
+  .hero-aside {
+    top: auto;
+    bottom: 112px;
+  }
+  .hero-bottom {
+    bottom: 20px;
+  }
+}
+@media (max-width: 480px) {
+  .hero {
+    min-height: 710px;
+  }
+  .header {
+    height: 150px;
+  }
+  .hero-copy {
+    top: 195px;
+  }
+  .hero-aside {
+    bottom: 125px;
+  }
+}
